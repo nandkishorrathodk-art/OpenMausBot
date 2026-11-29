@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { ChatReasoningDetails, ChatToolCalls, MAX_REASONING_DETAIL_CHARS, toolArguments } from "./openai-chat-protocol.ts";
+import { ChatReasoningDetails, ChatToolCalls, MAX_REASONING_DETAIL_CHARS, redactAskQuestions, toolArguments } from "./openai-chat-protocol.ts";
 
 const completeCall = {
   id: "call_echo",
@@ -248,5 +248,35 @@ describe("rejected tool arguments", () => {
     expect(message.startsWith(`tool arguments are not complete JSON; you sent ${text.length} characters: `)).toBe(true);
     expect(message).not.toContain("SYNTH");
     expect(message).toContain("[red");
+  });
+});
+
+describe("ask_user questions shown to the person", () => {
+  const secret = "sk-live-123456";
+  const redact = (text: string) => text.split(secret).join("[redacted]");
+
+  it("redacts secrets in every display string without changing the card's structure", () => {
+    const [asked] = redactAskQuestions([{
+      header: `Token ${secret}`,
+      question: `Confirm ${secret}?`,
+      multiSelect: true,
+      options: [
+        { label: `Use ${secret}`, description: `Header ${secret}` },
+        { label: "Skip" },
+      ],
+    }], redact);
+    expect(asked.header).toBe("Token [redacted]");
+    expect(asked.question).toBe("Confirm [redacted]?");
+    expect(asked.multiSelect).toBe(true);
+    expect(asked.options).toEqual([
+      { label: "Use [redacted]", description: "Header [redacted]" },
+      { label: "Skip" },
+    ]);
+  });
+
+  it("leaves an absent optional field absent", () => {
+    const [asked] = redactAskQuestions([{ question: "ok", options: [{ label: "Yes" }] }], redact);
+    expect("header" in asked).toBe(false);
+    expect("description" in asked.options[0]).toBe(false);
   });
 });
