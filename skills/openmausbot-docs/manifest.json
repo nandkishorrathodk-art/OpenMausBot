@@ -1,10 +1,15 @@
 {
   "id": "openmausbot-docs",
-  "name": "OpenMausBot Docs",
+  "name": "Parth Lab Docs",
   "version": "0.1.0",
-  "description": "Answer how OpenMausBot itself is configured, from this install's files and the app's own docs.",
+  "description": "Answer how Parth Lab itself is configured, from this install's files and the app's own docs.",
   "defaultEnabled": true,
   "triggerTerms": [
+    "parth lab 配置",
+    "parth lab 设置",
+    "parth lab config",
+    "parth lab settings",
+    "parth lab",
     "openmausbot",
     "open mausbot",
     "mausbot settings",

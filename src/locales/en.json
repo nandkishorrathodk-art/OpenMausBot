@@ -12339,7 +12339,6 @@
   "mascot.avatarCredit": "Avatar designs from Open Bot Avatar by Dominik Scholz",
   "remoteDesktop.browserHint": "Watching and driving this browser needs browser control for this paired device, in Settings → Phone & devices on the host computer.",
   "remoteDesktop.accessHint": "The host must enable cloud desktop access for this paired device in Settings → Phone & devices.",
-  "serverError.pair.oldCode": "That code is for the phone app. Pairing here needs a 12-character code like 7KQ2-M9XD-H4TP, made in Settings → Phone & devices on the computer or server you are connecting to.",
   "remote.devices.localOnly": "Wi-Fi and Tailscale only",
   "remote.diagnosis.subtitle": "Each step between your phone and this computer, and what to try.",
   "remote.diagnosis.route.tailscale": "Your phone can reach this computer on your tailnet.",

@@ -12386,7 +12386,6 @@
   "phone.pair.footShort": "Você pode desligar isso quando quiser em Celular e dispositivos.",
   "phone.otherPlace.line": "Celulares pareados com {place}",
   "connect.otherComputer": "Para outro computador com o app {app}: nesse computador, abra Configurações → Celular e dispositivos → Seus outros computadores.",
-  "serverError.pair.oldCode": "Esse código é para o app do celular. O pareamento aqui precisa de um código de 12 caracteres como 7KQ2-M9XD-H4TP, criado em Configurações → Celular e dispositivos no computador ou servidor ao qual você está se conectando.",
   "devices.computers.typeCode": "No outro computador, abra Conectar a um servidor no {app} e cole o link que você copiar aqui. Ou digite lá este endereço e este código.",
   "chat.settingsCard.elsewhere": "Isso é definido no próprio computador: abra o Parth Lab lá, depois Configurações → Celular e dispositivos → Seus outros computadores.",
   "alwaysOn.addComputerOn": "Para adicionar seu outro computador, escolha Parear um computador em Seus outros computadores, abaixo.",

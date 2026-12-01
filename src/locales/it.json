@@ -11935,7 +11935,6 @@
   "chat.settingsCard.elsewhere": "Questo è impostato sul computer stesso: aprire Parth Lab lì, quindi Impostazioni → Telefono & dispositivi → I vostri altri computer.",
   "remoteDesktop.browserHint": "Guardare e guidare questo browser ha bisogno di controllo del browser per questo dispositivo accoppiato, in Impostazioni → Telefono & dispositivi sul computer host.",
   "remoteDesktop.accessHint": "L'host deve abilitare l'accesso desktop cloud per questo dispositivo associato in Impostazioni → Phone & dispositivi.",
-  "serverError.pair.oldCode": "Quel codice e' per l'app del telefono. L'accoppiamento qui ha bisogno di un codice a 12 caratteri come 7KQ2-M9XD-H4TP, fatto in Impostazioni → Telefono & dispositivi sul computer o server a cui si sta connettendo.",
   "remote.devices.localOnly": "Solo Wi-Fi e Tailscale",
   "remote.diagnosis.subtitle": "Ogni passaggio tra il telefono e questo computer, e cosa provare.",
   "remote.diagnosis.route.tailscale": "Il telefono può raggiungere questo computer sulla tua tailnet.",
