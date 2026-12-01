@@ -15,6 +15,32 @@ upstream's, and the engagement ledgers (`server/engagement.ts`,
 Every commit below was cherry-picked with `-n` against `ba583223f` and applied
 without a conflict.
 
+## 0.1.190 server sync
+
+Upstream moved 0.1.185 → 0.1.190: 1,016 commits, 206 `fix:`. This sync took the
+128 fixes that touch only `server/`, so the rebrand surface (`src/`, `electron/`,
+locales) is untouched. It is a cherry-pick sync rather than a whole
+`upstream/main` merge, because a merge would also drag in the feature trains the
+fork does not carry.
+
+- 83 applied cleanly.
+- 8 skipped because upstream reverted them after CI failures (`#7853`
+  Antigravity/teammate-result train, `#4984` meetings/whisper train).
+- 7 ported by hand: `80d569e28` (ask_user redaction only; its custom-header half
+  targets `openai-compat-headers.ts`, absent here), `f2aae4a25`, `2c0fccb6b`,
+  `3ffcd56eb`, `28e03b2ac`, `67fe88bcc`, `8f34cdf1a`.
+- 3 are not applicable because the code they change does not exist here:
+  `b94d19216` (`outside-file-guard.ts`, replaced by `secret-folder.ts`),
+  `cfe0dc167` (sync ZIP readers; this tree is async only), `373a2ecd9`
+  (automatic thread-title tracker; this tree has none).
+- The rest target features absent here (owner pages, Rapid-MLX discovery,
+  teammate skills, custom headers) or need a multi-driver port (screenshots,
+  hand-offs, skills import, Antigravity tool naming) and remain untaken.
+
+Validation for this sync: `pnpm typecheck` plus the focused suites the ports
+touch (`policy`, `app-settings/host`, `system-prompt`, `openai-chat-protocol`,
+`codex-instructions`, `check-backs.e2e`).
+
 ## Take these
 
 | Commit | What it fixes | Files |
