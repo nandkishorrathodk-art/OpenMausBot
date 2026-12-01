@@ -97,6 +97,8 @@ const ALLOWED: Record<string, string> = {
   "rail.local": "the owner's own name for the ＋ choice that adds a workspace of this computer's own",
   "rail.localNumbered": "a new workspace's first name, which the person may change, in the owner's word for it",
   "devicesPage.map.servers": "the device map's narrow column header, which the owner asked to keep short; the list under it says your own servers",
+  "devicesPage.addFlow.computerPaste": "the menu item a person picks in another app, literally \"Connect to a server\"",
+  "devicesPage.addFlow.serverDesktop": "the menu item a person picks in another app, literally \"Connect to a server\"",
 };
 
 const prefixes = Object.values(EVERYDAY_PREFIXES).flat();

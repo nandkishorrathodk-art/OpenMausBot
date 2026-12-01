@@ -10593,8 +10593,6 @@
   "engineSetup.antigravity.emailUnavailable": "已使用 Google 登入 · 無法取得帳號電子郵件",
   "remoteDesktop.browserHint": "要觀看和操作這個瀏覽器，需要在主機電腦的「設定 → 手機和裝置」中為這部配對裝置開啟瀏覽器控制。",
   "remoteDesktop.accessHint": "主機必須在「設定 → 手機和裝置」中為這部配對裝置開啟雲端桌面存取。",
-  "native.menu.connect": "連線到伺服器…",
-  "native.dialog.connectFailed.detail": "你也可以選擇「連線到伺服器」，在設定中輸入位址。",
   "remote.devices.localOnly": "僅限 Wi-Fi 和 Tailscale",
   "devices.moreWays": "更多連線方式",
   "devices.reach.wifi": "在同一個 Wi-Fi 上",
